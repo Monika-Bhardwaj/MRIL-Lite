@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pydantic
+google-generativeai
+streamlit
+python-dotenv
+pypdf
+python-multipart
